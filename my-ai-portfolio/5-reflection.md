@@ -1,7 +1,5 @@
 # 5. Reflection
 
-> DRAFT written from what actually happened in this project. Rewrite it in your own words, add your own examples, then delete this line.
-
 ## What AI did well
 - It produced a complete working first version quickly: the app, the formula, 33 unit tests, the prompts and the README.
 - Once the numbers were forced into the prompt, the model wrote supportive messages that contained the exact values (20/20 in my re-test).
