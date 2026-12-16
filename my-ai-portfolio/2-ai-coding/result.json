@@ -1,0 +1,52 @@
+[
+  {
+    "project": "Attendance Shortfall Alert System",
+    "file": "sample_1.txt",
+    "document_type": "MEDICAL CERTIFICATE",
+    "student_id": "S011",
+    "section": "B",
+    "subject": "Physics",
+    "dates": "10-12-2026 to 12-12-2026",
+    "reason": "Viral fever and acute throat infection (advised 3 days rest)"
+  },
+  {
+    "project": "Attendance Shortfall Alert System",
+    "file": "sample_2.txt",
+    "document_type": "ON-DUTY (OD) PERMISSION LETTER",
+    "student_id": "S010",
+    "section": "A",
+    "subject": "Chemistry",
+    "dates": "14 Dec 2026",
+    "reason": "Inter-College AI Hackathon at Anna University, Chennai"
+  },
+  {
+    "project": "Attendance Shortfall Alert System",
+    "file": "sample_3.txt",
+    "document_type": "SPORTS REPRESENTATION OD SLIP",
+    "student_id": "S021",
+    "section": "C",
+    "subject": "Mathematics",
+    "dates": "2026-12-15",
+    "reason": "University Zone Basketball Tournament"
+  },
+  {
+    "project": "Attendance Shortfall Alert System",
+    "file": "sample_4.txt",
+    "document_type": "PARENT LEAVE NOTE",
+    "student_id": "S027",
+    "section": "C",
+    "subject": "Mathematics",
+    "dates": "01/12/2026 to 03/12/2026",
+    "reason": "Family medical emergency in hometown"
+  },
+  {
+    "project": "Attendance Shortfall Alert System",
+    "file": "sample_5.txt",
+    "document_type": "HOSPITAL DISCHARGE SUMMARY",
+    "student_id": "S030",
+    "section": "C",
+    "subject": "Physics",
+    "dates": "16.12.2026",
+    "reason": "Outpatient dental surgery follow-up"
+  }
+]
