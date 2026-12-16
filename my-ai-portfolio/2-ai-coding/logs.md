@@ -1,26 +1,28 @@
 # 📋 AI Coding Logs — Attendance Document Extraction
 
-> **PROJECT:** `Attendance Shortfall Alert System` (`Streamlit` • `Pandas` • `Groq API`)  
-> **MODELS TESTED:** `ChatGPT` • `Gemini` • `Copilot` • `Claude`  
-> **DATASET:** `5 Student Medical, On-Duty (OD) & Leave Documents`
+**PROJECT:** `Attendance Shortfall Alert System` (`Streamlit` • `Pandas` • `Groq API`)  
+**MODELS TESTED:** `ChatGPT` • `Gemini` • `Copilot` • `Claude`  
+**DATASET:** `5 Student Medical, On-Duty (OD) & Leave Documents`
 
 ---
 
-> ### **1. 🎯 OBJECTIVE**
-> Evaluate and compare structured data extraction across **ChatGPT, Gemini, Copilot, and Claude** using **5 sample student medical/OD excuse documents** mapped directly to the **Attendance Shortfall Alert System** CSV schema (`student_id`, `section`, `subject`, `classes_held`, `classes_attended`, `remaining_classes`).
+## **1. 🎯 OBJECTIVE**
+
+Evaluate and compare structured data extraction across **ChatGPT, Gemini, Copilot, and Claude** using **5 sample student medical/OD excuse documents** mapped directly to the **Attendance Shortfall Alert System** CSV schema (`student_id`, `section`, `subject`, `classes_held`, `classes_attended`, `remaining_classes`).
 
 ---
 
-> ### **2. 💬 STRUCTURED EXTRACTION PROMPT**
-> * **ROLE:** You are a data-extraction assistant for a college Attendance Shortfall Alert System.
-> * **TASK:** Extract `student_id` (format `S001`–`S030`), `section` (`A`, `B`, `C`), `subject` (`Physics`, `Chemistry`, `Mathematics`), `dates`, and `reason` from 5 student medical/OD/leave notes.
-> * **CONTEXT:** In our Streamlit app, pandas flags 32 records below 75% (23 recoverable, 9 not recoverable using `3 * held - 4 * attended`) and `openai/gpt-oss-120b` drafts parent alert messages. Extracting `student_id`, `section`, and `subject` from student excuse documents lets faculty verify excused absences before sending parent alerts.
-> * **INSTRUCTIONS / CONSTRAINTS:** Return **only clean JSON** with the exact keys listed above and zero extra commentary.
-> * **FORMAT:** JSON array tagged with `"Attendance Shortfall Alert System"`.
+## **2. 💬 STRUCTURED EXTRACTION PROMPT**
+
+* **ROLE:** You are a data-extraction assistant for a college Attendance Shortfall Alert System.
+* **TASK:** Extract `student_id` (format `S001`–`S030`), `section` (`A`, `B`, `C`), `subject` (`Physics`, `Chemistry`, `Mathematics`), `dates`, and `reason` from 5 student medical/OD/leave notes.
+* **CONTEXT:** In our Streamlit app, pandas flags 32 records below 75% (23 recoverable, 9 not recoverable using `3 * held - 4 * attended`) and `openai/gpt-oss-120b` drafts parent alert messages. Extracting `student_id`, `section`, and `subject` from student excuse documents lets faculty verify excused absences before sending parent alerts.
+* **INSTRUCTIONS / CONSTRAINTS:** Return **only clean JSON** with the exact keys listed above and zero extra commentary.
+* **FORMAT:** JSON array tagged with `"Attendance Shortfall Alert System"`.
 
 ---
 
-> ### **3. 📂 SAMPLE ATTENDANCE DOCUMENTS (5 RECORDS FROM APP DATASET)**
+## **3. 📂 SAMPLE ATTENDANCE DOCUMENTS (5 RECORDS FROM APP DATASET)**
 
 | Sample | File Path | Student ID | Section | Subject | App Shortfall Status | Absence Dates | Reason |
 | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -32,7 +34,7 @@
 
 ---
 
-> ### **4. ⚖️ 4-MODEL COMPARISON: CHATGPT VS. GEMINI VS. COPILOT VS. CLAUDE**
+## **4. ⚖️ 4-MODEL COMPARISON: CHATGPT VS. GEMINI VS. COPILOT VS. CLAUDE**
 
 | AI Model | Accuracy | Date Formatting | JSON & Schema Adherence | Key Observation |
 | :--- | :---: | :--- | :--- | :--- |
@@ -43,12 +45,14 @@
 
 ---
 
-> ### **5. 🛠️ KEY ISSUES & FIXES LOGGED**
-> * **Inconsistent Field Labels:** Student documents used `Student ID:`, `ID:`, `Roll No:`, and `Register No:`. Standardizing the extraction rules to map all four labels into `student_id` eliminated `"Not Found"` errors.
-> * **Schema & Key Drift:** Without explicit JSON key enforcement, models occasionally renamed `student_id` to `id` or added conversational text outside the JSON block.
+## **5. 🛠️ KEY ISSUES & FIXES LOGGED**
+
+* **Inconsistent Field Labels:** Student documents used `Student ID:`, `ID:`, `Roll No:`, and `Register No:`. Standardizing the extraction rules to map all four labels into `student_id` eliminated `"Not Found"` errors.
+* **Schema & Key Drift:** Without explicit JSON key enforcement, models occasionally renamed `student_id` to `id` or added conversational text outside the JSON block.
 
 ---
 
-> ### **6. 💡 KEY TAKEAWAYS**
-> * **Multi-Model Benchmarking:** Testing across **ChatGPT, Gemini, Copilot, and Claude** on the same 5 attendance documents proves that every model makes subtle formatting assumptions unless strict JSON schema rules are defined.
-> * **Direct Project Integration:** Mapping student excuse notes into `student_id`, `section`, and `subject` allows faculty to verify valid medical/OD absences right alongside the Attendance Shortfall Alert System's pandas flags.
+## **6. 💡 KEY TAKEAWAYS**
+
+* **Multi-Model Benchmarking:** Testing across **ChatGPT, Gemini, Copilot, and Claude** on the same 5 attendance documents proves that every model makes subtle formatting assumptions unless strict JSON schema rules are defined.
+* **Direct Project Integration:** Mapping student excuse notes into `student_id`, `section`, and `subject` allows faculty to verify valid medical/OD absences right alongside the Attendance Shortfall Alert System's pandas flags.
