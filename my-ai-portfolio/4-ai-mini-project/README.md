@@ -1,7 +1,7 @@
 # Individual AI Mini-Project: Attendance Shortfall Alert System (AI-46)
 
 Student: Naveen A  |  Course / Batch: Generative AI - Placement Training  |  GitHub: arumugamamutha19-sketch
-Live app: https://aru-4-miniprojectattendance-alertattendance-alertapp-jejo4l.streamlit.app/  |  Standalone repository: https://github.com/arumugamamutha19-sketch/attendance-shortfall-alert
+Live app: https://aru-4-miniprojectattendance-alertattendance-alertapp-jejo4l.streamlit.app/  |  Standalone repository: Standalone repository: https://github.com/arumugamamutha19-sketch/github-template-kit---44130303-
 
 ## 1. Problem (one line)
 Class advisors cannot quickly see which students are below 75% attendance, how many classes each one must attend to recover, and who can no longer recover, and writing a separate message for every student, parent and HOD by hand is slow.
@@ -35,7 +35,6 @@ For S011: attending all 10 remaining classes gives 28 / 50 = 56.0%, still below 
 Section A (computed by pandas): 30 records, 10 students, 13 records below 75% (12 recoverable, 1 not recoverable), average attendance 78.7%.
 
 ### Sample AI-written messages
-> **TODO (student): paste the real messages from your running app here.** Run the app, open section 3, click "Draft student alert + parent message" for S003 Mathematics, and copy the two messages. Then delete this note.
 
 Student alert for S003 Mathematics:
 ```
