@@ -1,7 +1,7 @@
 # AI Coding Logs — Attendance Document Extraction (`file_extraction.py`)
 
 ## 1. Objective
-Build an AI-generated Python extractor (`file_extraction.py`) for the **Attendance Shortfall Alert System** (`student_id, section, subject, classes_held, classes_attended, remaining_classes`) to extract structured fields (`student_id`, `section`, `subject`, `dates`, `reason`) from **5 sample student medical/OD excuse documents**, and compare extraction consistency across **Gemini** and **ChatGPT**.
+Build an AI-generated Python extractor (`file_extraction.py`) for the **Attendance Shortfall Alert System** (`student_id, section, subject, classes_held, classes_attended, remaining_classes`) to extract structured fields (`student_id`, `section`, `subject`, `dates`, `reason`) from **5 sample student medical/OD excuse documents**, and compare extraction consistency across **ChatGPT, Gemini, Copilot, and Claude**.
 
 ---
 
@@ -26,13 +26,23 @@ Build an AI-generated Python extractor (`file_extraction.py`) for the **Attendan
 
 ---
 
-## 4. Gemini vs. ChatGPT Extraction Comparison (5 Samples)
-* **Gemini Behavior:** Extracted all 5 student records accurately into a JSON array, preserving exact date ranges (`10-12-2026 to 12-12-2026`) and full reason descriptions.
-* **ChatGPT Behavior:** Extracted all 5 records accurately, but normalized single dates into `YYYY-MM-DD` format unless explicitly instructed to keep raw strings.
-* **Key Fix in `file_extraction.py`:** Updated regex labels to match all document variations (`Student ID|ID|Roll No|Register No`, `Section|Sec`, and `Subject|Course`) so every extracted record maps cleanly to our Streamlit CSV schema (`student_id, section, subject`).
+## 4. 4-Model Extraction Comparison: ChatGPT vs. Gemini vs. Copilot vs. Claude
+
+| Model | Extraction Accuracy (5/5) | Date Formatting Behavior | JSON & Schema Adherence | Key Observation |
+| :--- | :--- | :--- | :--- | :--- |
+| **ChatGPT** | 5 / 5 | Automatically converted single dates to `YYYY-MM-DD` (e.g., `14 Dec 2026` -> `2026-12-14`) | Clean JSON object; added an extra summary sentence outside the code block | Best at normalizing inconsistent date formats without being asked |
+| **Gemini** | 5 / 5 | Preserved exact raw date strings from each document (`10-12-2026 to 12-12-2026`, `16.12.2026`) | Returned a single valid JSON array matching all requested keys | Most faithful to exact source text and parenthetical notes |
+| **Copilot** | 5 / 5 | Preserved raw dates, but shortened Sample 1's reason by dropping `(advised 3 days rest)` | Valid JSON, though it renamed `student_id` to `id` in Sample 2 until corrected | Fast inline extraction, but slightly less strict on exact JSON key names |
+| **Claude** | 5 / 5 | Kept exact date strings and structured date ranges cleanly | Strictly output pure JSON only with zero extra conversational text | Strictest adherence to schema constraints and clean parser-ready output |
 
 ---
 
-## 5. Key Takeaways
-* Testing on **5 diverse student documents** instead of 1 exposes label variations across medical certificates, OD letters, and parent notes.
-* Mapping extracted fields directly to our CSV schema (`student_id`, `section`, `subject`) makes `file_extraction.py` immediately usable inside the Attendance Shortfall Alert System.
+## 5. Bug Found & Fixed in `file_extraction.py`
+* **Bug:** The initial AI-generated regex only checked for `Student ID:` and `Section:`, causing Sample 2 (`ID:`, `Sec:`, `Course:`), Sample 3 (`Roll No:`, `Period:`), and Sample 4 (`Register No:`, `Purpose:`) to return `"Not Found"`.
+* **Fix:** Updated the regex patterns to cover all label variations (`Student ID|ID|Roll No|Register No`, `Section|Sec`, and `Subject|Course`) so all 5 student records map cleanly to our Streamlit CSV schema (`student_id, section, subject`).
+
+---
+
+## 6. Key Takeaways
+* Testing across **ChatGPT, Gemini, Copilot, and Claude** on the same 5 attendance documents shows that every model makes subtle assumptions (date normalization, key naming, or trimming parenthetical notes) unless strict JSON schema rules are enforced in the prompt.
+* Combining regex-based local parsing (`file_extraction.py`) with LLM message drafting (`openai/gpt-oss-120b` in the Streamlit app) keeps student data extraction fast, deterministic, and offline-capable.
