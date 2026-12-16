@@ -1,14 +1,23 @@
-📧 AI EMAIL SUMMARY
+## **📧 AI EMAIL SUMMARY (ATTENDANCE SHORTFALL REVIEW)**
 
-Subject: Summary: Sem III Internal Assessment Attendance Shortfall Review
-📊 Key Numbers
-• Total Records Audited: 90 across Sections A, B, and C (Physics, Chemistry, Mathematics).
-• Below 75% Threshold: 32 records (23 recoverable, 9 non-recoverable).
-• Key Flagged Cases: S011 (Section B Physics – needs 48 classes; non-recoverable), S021 & S027 (Section C Mathematics – non-recoverable at 63.64%), S010 (Section A Chemistry – recoverable at 61.11%), and S030 (Section C Physics – recoverable at 65.00%).
-✅ Decisions Made
-• Medical leave for S011 (10–12 Dec) and dental surgery follow-up for S030 (16 Dec) were logged, though S011 remains below the 75% threshold.
-• HOD approved immediate parent shortfall alerts ahead of internal exam hall-ticket generation.
-📌 Action Items
-• All Subject Faculty: Dispatch automated parent shortfall alerts for all 23 recoverable records by Thursday, 18 Dec 2026.
-• Class Advisors (Sections A, B & C): Schedule mandatory parent counseling for the 9 non-recoverable cases before Monday, 21 Dec 2026.
-• Physics Faculty: Verify and send parent warning notices for S011 and S030 by Friday, 5:00 PM.
+### **Structured Prompt Used**
+* **ROLE:** You are an academic coordinator assisting a college Head of Department (HOD).
+* **TASK:** Summarize a multi-sender faculty email thread on semester attendance shortfalls (`<75%` threshold) into **Key Numbers**, **Decisions Made**, and **Action Items (Owner + Deadline)** under 120 words.
+* **CONTEXT:** Our Streamlit app analyzed 90 student-subject records across Sections A, B, and C for Physics, Chemistry, and Mathematics using `3 * held - 4 * attended`.
+* **INSTRUCTIONS / CONSTRAINTS:** Use only exact figures and student IDs (`S011`, `S010`, `S021`, `S027`, `S030`) present in the email thread with zero invented data.
+
+### **AI-Generated Summary Output**
+
+* **📊 Key Numbers:**
+  * **Total Records Audited:** 90 across Sections A, B, and C.
+  * **Below 75% Threshold:** 32 records (**23 recoverable**, **9 non-recoverable**).
+  * **Key Flagged Cases:** `S011` (Section B Physics – needs 48 classes; non-recoverable), `S021` & `S027` (Section C Mathematics – non-recoverable at 63.64%), `S010` (Section A Chemistry – recoverable at 61.11%), and `S030` (Section C Physics – recoverable at 65.00%).
+
+* **✅ Decisions Made:**
+  * Medical leave for `S011` (10–12 Dec) and dental surgery follow-up for `S030` (16 Dec) were logged, though `S011` still falls short of the 75% requirement.
+  * HOD approved immediate parent shortfall notifications ahead of internal assessment hall-ticket generation.
+
+* **📌 Action Items:**
+  * **All Subject Faculty:** Dispatch automated parent shortfall alerts for all **23 recoverable records** via the Streamlit app by **Thursday, 18 Dec 2026**.
+  * **Class Advisors (Sections A, B & C):** Schedule mandatory parent counseling for the **9 non-recoverable cases** before **Monday, 21 Dec 2026**.
+  * **Physics Faculty:** Verify and send parent warning notices for `S011` and `S030` by **Friday, 5:00 PM**.
