@@ -1,40 +1,83 @@
+"""
+===============================================================================
+  ATTENDANCE DOCUMENT EXTRACTOR — Attendance Shortfall Alert System
+  Extracts structured fields (student_id, section, subject, dates, reason)
+  from student medical certificates, On-Duty (OD) slips, and leave notes
+  to match the Streamlit CSV schema (student_id, section, subject).
+===============================================================================
+"""
+
 import glob
 import json
 import os
 import re
 
-def extract_invoice_data(text, filename):
-    vendor_match = re.search(r"(?:Vendor|From|Company|Supplier|Store):\s*(.+)", text, re.IGNORECASE)
-    vendor = vendor_match.group(1).strip() if vendor_match else "Not Found"
 
-    inv_match = re.search(r"(?:Invoice No|Bill Number|Ref No|Invoice #|Memo No):\s*(.+)", text, re.IGNORECASE)
-    invoice_no = inv_match.group(1).strip() if inv_match else "Not Found"
+# -----------------------------------------------------------------------------
+# 1. EXTRACT STRUCTURED ATTENDANCE FIELDS FROM DOCUMENT TEXT
+# -----------------------------------------------------------------------------
+def extract_attendance_document(text: str, filename: str) -> dict:
+    # Extract Document Type from the first non-empty line
+    lines = [line.strip() for line in text.strip().splitlines() if line.strip()]
+    document_type = lines[0] if lines else "Attendance Note"
 
-    date_match = re.search(r"(?:Invoice Date|Date|Dated|Billing Date):\s*(.+)", text, re.IGNORECASE)
-    date = date_match.group(1).strip() if date_match else "Not Found"
+    # Extract Student ID (e.g., S011, S010, S021, S027, S030)
+    id_match = re.search(
+        r"(?:Student ID|ID|Roll No|Register No):\s*(S\d+)", text, re.IGNORECASE
+    )
+    student_id = id_match.group(1).upper() if id_match else "Not Found"
 
-    total_match = re.search(r"(?:Total Amount|Grand Total|Net Payable|Total Due|Total):\s*(.+)", text, re.IGNORECASE)
-    total = total_match.group(1).strip() if total_match else "Not Found"
+    # Extract Section (A, B, C)
+    sec_match = re.search(
+        r"(?:Section|Sec):\s*([A-Z])", text, re.IGNORECASE
+    )
+    section = sec_match.group(1).upper() if sec_match else "Not Found"
+
+    # Extract Subject (Physics, Chemistry, Mathematics)
+    sub_match = re.search(
+        r"(?:Subject|Course):\s*(.+)", text, re.IGNORECASE
+    )
+    subject = sub_match.group(1).strip() if sub_match else "Not Found"
+
+    # Extract Absence / On-Duty Dates
+    date_match = re.search(
+        r"(?:Absence Dates|Leave Dates|Dates|Date|Period):\s*(.+)", text, re.IGNORECASE
+    )
+    dates = date_match.group(1).strip() if date_match else "Not Found"
+
+    # Extract Reason / Purpose
+    reason_match = re.search(
+        r"(?:Reason|Diagnosis|Event|Purpose|Remarks):\s*(.+)", text, re.IGNORECASE
+    )
+    reason = reason_match.group(1).strip() if reason_match else "Not Found"
 
     return {
+        "project": "Attendance Shortfall Alert System",
         "file": filename,
-        "vendor": vendor,
-        "invoice_number": invoice_no,
-        "date": date,
-        "total_amount": total
+        "document_type": document_type,
+        "student_id": student_id,
+        "section": section,
+        "subject": subject,
+        "dates": dates,
+        "reason": reason,
     }
 
+
+# -----------------------------------------------------------------------------
+# 2. BATCH PROCESS ALL 5 SAMPLE DOCUMENTS & OUTPUT CLEAN JSON
+# -----------------------------------------------------------------------------
 def main():
-    sample_files = sorted(glob.glob("samples/invoice_*.txt"))
-    results = []
+    sample_files = sorted(glob.glob("samples/sample_*.txt"))
+    extracted_records = []
 
     for filepath in sample_files:
         with open(filepath, "r", encoding="utf-8") as f:
             content = f.read()
-        data = extract_invoice_data(content, os.path.basename(filepath))
-        results.append(data)
+        record = extract_attendance_document(content, os.path.basename(filepath))
+        extracted_records.append(record)
 
-    print(json.dumps(results, indent=2, ensure_ascii=False))
+    print(json.dumps(extracted_records, indent=2, ensure_ascii=False))
+
 
 if __name__ == "__main__":
     main()
