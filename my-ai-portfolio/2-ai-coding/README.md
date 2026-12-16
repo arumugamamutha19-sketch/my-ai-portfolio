@@ -1,36 +1,66 @@
-# 2. AI coding: code written by AI, one bug, the fix
+# 💻 2. AI Coding — Attendance Shortfall Alert System
 
-## Code written by AI
-`llm.py` in the mini-project (the part that calls the Groq API and checks the AI's answer) was written with Claude. Full file: [../4-ai-mini-project/llm.py](../4-ai-mini-project/llm.py).
+**Project:** `Attendance Shortfall Alert System` (`Streamlit` • `Pandas` • `Groq API`)  
+**Focus:** AI-assisted code generation, multi-model extraction benchmarking, and debugging deprecated API models.
 
-## The bug I found
-**Symptom:** after clicking "Draft student alert + parent message", the app showed:
+---
+
+## **1. 📂 FOLDER STRUCTURE**
+
+```text
+2-ai-coding/
+├── file_extraction.py
+├── logs.md
+├── README.md
+└── samples/
+    ├── sample_1.txt
+    ├── sample_2.txt
+    ├── sample_3.txt
+    ├── sample_4.txt
+    └── sample_5.txt
 ```
-Groq API error (status 404). Please try again.
-```
-The tables worked, so the problem was only in the AI call.
 
-**How I found it**
-1. The message came from the error handling in `llm.py` (`groq.APIStatusError`, status 404 = "not found").
-2. The key was accepted (a wrong key would give 401), so the request reached Groq but something it asked for did not exist.
-3. The only thing in the request that could be "not found" was the model name. I checked Groq's deprecation notices: `llama-3.3-70b-versatile`, the model in the AI-written code, was retired on 16 August 2026.
+* **`file_extraction.py`** — Python utility that extracts `student_id`, `section`, `subject`, `dates`, and `reason` from student medical/OD excuse documents to match the Streamlit app's CSV schema.
+* **`logs.md`** — Structured prompt, 5-sample dataset mapping (`S011`, `S010`, `S021`, `S027`, `S030`), and 4-model extraction comparison (**ChatGPT vs. Gemini vs. Copilot vs. Claude**).
+* **`samples/`** — 5 sample student medical, On-Duty (OD), and leave excuse notes used for testing.
 
-**The original line (AI-written, outdated):**
+---
+
+## **2. 🐛 AI CODING BUG & FIX (`llm.py` IN MINI-PROJECT)**
+
+### **Code Written by AI**
+`llm.py` in the mini-project (the module that calls the Groq API and validates the AI's response) was written with Claude.  
+**Full file:** [`../4-ai-mini-project/llm.py`](../4-ai-mini-project/llm.py)
+
+### **The Bug I Found**
+* **Symptom:** After clicking **"Draft student alert + parent message"**, the Streamlit app displayed:
+  `Groq API error (status 404). Please try again.`
+* **Isolation:** The attendance tables and pandas shortfall calculations worked properly, confirming the issue was isolated to the Groq API call.
+
+### **How I Found It**
+1. The message came from the error handling in `llm.py` (`groq.APIStatusError`, status `404` = *"Not Found"*).
+2. The API key was accepted (an invalid key returns `401`), so the request reached Groq—meaning a requested resource did not exist.
+3. Checking Groq's deprecation notices confirmed that `llama-3.3-70b-versatile` (used in the AI-written code) was retired on **16 August 2026**.
+
+### **The Fix**
+I updated the model name to `openai/gpt-oss-120b` and raised `max_tokens` from `500` to `1500` because `openai/gpt-oss-120b` is a reasoning model that uses part of its token budget for thinking—500 tokens could leave too little for the parent alert message itself.
+
+**Original line (AI-written, outdated):**
 ```python
 MODEL = "llama-3.3-70b-versatile"
 ...
 max_tokens=500,
 ```
-**The fix:**
+
+**Updated fix:**
 ```python
 MODEL = "openai/gpt-oss-120b"
 ...
 max_tokens=1500,
 ```
-I also raised `max_tokens` because `openai/gpt-oss-120b` is a reasoning model: it uses part of the token budget for thinking, and 500 could leave too little for the message itself.
 
-**Result after the fix:** the messages were drafted and the "Numbers used" box matched the numbers in the messages. The v1 vs v2 evaluation then ran 40 real model calls without API errors.
+* **Result After Fix:** Parent and student alert messages were drafted reliably, the **"Numbers used"** box matched the exact pandas figures, and the `v1` vs. `v2` evaluation ran **40 live model calls** without API errors.
 
-## What I learned
-- AI-written code can use facts that were true when the AI was trained but are out of date today (here, a model name). Always check external names, versions and limits against the provider's current documentation.
-- Good error messages in the app ("Groq API error (status 404)") made the bug fast to locate.
+### **What I Learned**
+* **Verify AI Knowledge Cutoffs:** AI-written code can use model names or limits that were valid during training but are retired today. Always check external identifiers against the provider's live documentation.
+* **Clear Error Messages Speed Up Debugging:** Surfacing the exact HTTP status (`status 404`) in the UI made locating the root cause fast and straightforward.
