@@ -1,27 +1,4 @@
-# ⚡ 3. AI Productivity — Attendance Shortfall Alert System
-
-**Project:** `Attendance Shortfall Alert System` (`Streamlit` • `Pandas` • `Groq API` • `openai/gpt-oss-120b`)  
-**Focus:** Automating academic email summaries, HOD reports, and presentation outlines using structured prompt constraints.
-
----
-
-## **1. 📂 FOLDER STRUCTURE**
-
-```text
-3-productivity/
-├── email.md
-├── README.md
-├── slide-outline.md
-└── summary.md
-```
-
-* **[`email.md`](./email.md)** — Raw multi-faculty email thread, prompt template, and AI-generated action summary.
-* **[`slide-outline.md`](./slide-outline.md)** — Presentation deck outline for the Attendance Shortfall Alert System review.
-* **[`summary.md`](./summary.md)** — Executive summary of attendance shortfall metrics across Sections A, B, and C.
-
----
-
-## **2. 📧 AI EMAIL SUMMARY (ATTENDANCE SHORTFALL REVIEW)**
+## **📧 AI EMAIL SUMMARY (ATTENDANCE SHORTFALL REVIEW)**
 
 ### **Structured Prompt Used**
 * **ROLE:** You are an academic coordinator assisting a college Head of Department (HOD).
@@ -44,9 +21,3 @@
   * **All Subject Faculty:** Dispatch automated parent shortfall alerts for all **23 recoverable records** via the Streamlit app by **Thursday, 18 Dec 2026**.
   * **Class Advisors (Sections A, B & C):** Schedule mandatory parent counseling for the **9 non-recoverable cases** before **Monday, 21 Dec 2026**.
   * **Physics Faculty:** Verify and send parent warning notices for `S011` and `S030` by **Friday, 5:00 PM**.
-
----
-
-## **3. 💡 KEY PRODUCTIVITY TAKEAWAYS**
-* **Zero-Hallucination Grounding:** Locking the prompt to exact student IDs and pandas metrics prevents AI from inventing attendance percentages.
-* **Action-First Formatting:** Forcing **Key Numbers**, **Decisions Made**, and **Owner + Deadline** bullets turns long email threads into ready-to-execute tasks in seconds.
