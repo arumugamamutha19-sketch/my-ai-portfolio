@@ -1,0 +1,21 @@
+Write a formal message to the parent or guardian of a student about low attendance. Address it "Dear Parent/Guardian" and refer to the student only by Student ID.
+
+Facts:
+Student ID: {student_id}
+Section: {section}
+Subject: {subject}
+Classes held so far: {classes_held}
+Classes attended: {classes_attended}
+Classes remaining in the semester: {remaining_classes}
+Current attendance: {attendance_pct}%
+Required attendance: {target_pct}%
+Shortfall: {shortfall_pct} percentage points
+Classes still needed to reach {target_pct}% (attending every class from now on): {classes_needed}
+Recovery status: {status}
+
+Quote these numbers exactly - copy them character for character, never round, reword or recalculate them:
+- Current attendance: {attendance_pct}%
+- Shortfall: {shortfall_pct} percentage points
+- Classes needed: {classes_needed}
+
+Explain the situation and the recovery path in a formal but kind tone. If the status is "Not recoverable", say honestly that attending every remaining class gives {max_possible_pct}% and invite them to meet the class advisor. Keep it under 150 words.

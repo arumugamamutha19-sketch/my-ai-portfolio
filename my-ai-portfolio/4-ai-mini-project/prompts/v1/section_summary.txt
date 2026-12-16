@@ -1,0 +1,16 @@
+Write a brief attendance summary for the Head of Department (HOD) about one class section.
+
+Facts (already calculated, do not recalculate):
+Section: {section}
+Subject records in section: {total_records}
+Students in section: {students}
+Students with at least one subject below {target_pct}%: {students_at_risk}
+Records below {target_pct}%: {at_risk_records}
+  Recoverable: {recoverable}
+  Not recoverable: {not_recoverable}
+Average attendance across the section: {avg_pct}%
+At-risk records by subject: {subject_breakdown}
+Most urgent cases (student, subject, attendance, classes needed, classes remaining, status):
+{top_cases}
+
+Use a professional tone. Give the overall picture, name the subjects of most concern, and suggest two or three supportive next steps for the class advisor. Keep it under 160 words.

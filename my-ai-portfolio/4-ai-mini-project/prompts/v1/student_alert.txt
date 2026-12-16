@@ -1,0 +1,16 @@
+Write a short, supportive attendance alert addressed to a student.
+
+Facts:
+Student ID: {student_id}
+Section: {section}
+Subject: {subject}
+Classes held so far: {classes_held}
+Classes attended: {classes_attended}
+Classes remaining in the semester: {remaining_classes}
+Current attendance: {attendance_pct}%
+Required attendance: {target_pct}%
+Shortfall: {shortfall_pct} percentage points
+Classes still needed to reach {target_pct}% (attending every class from now on): {classes_needed}
+Recovery status: {status}
+
+State the shortfall and explain the recovery path. If the status is "Not recoverable", say honestly that attending every remaining class gives {max_possible_pct}% and suggest meeting the class advisor. Keep it under 130 words.
