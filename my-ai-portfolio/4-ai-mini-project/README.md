@@ -39,11 +39,21 @@ Section A (computed by pandas): 30 records, 10 students, 13 records below 75% (1
 
 Student alert for S003 Mathematics:
 ```
-PASTE THE STUDENT ALERT HERE
+Dear Student,
+
+Your attendance record for Mathematics (Section A, ID S003) shows Current attendance: 70.0%. This is a Shortfall: 5.0 percentage points from the required 75%. To meet the requirement you need to attend the next 8 classes in a row (Classes needed: 8). Since the recovery status is Recoverable, attending every remaining class will bring you to the required level. Please keep up the effort, and let us know if you need any support.
+
+Class Advisor
 ```
 Parent message for S003 Mathematics:
 ```
-PASTE THE PARENT MESSAGE HERE
+Dear Parent/Guardian,
+
+I am writing regarding your child’s attendance in Mathematics (Section A), Student ID S003. To date, 40 classes have been held and 28 attended, giving a Current attendance: 70.0%. The required attendance is 75%, resulting in a Shortfall: 5.0 percentage points. With 24 classes remaining, attending every remaining session would bring the attendance to the required level; the student would need to attend Classes needed: 8 more classes to reach 75%. This situation is Recoverable, and consistent attendance will allow the student to meet the requirement.
+
+We appreciate your support in encouraging regular attendance. Please feel free to discuss any concerns with me.
+
+Class Advisor
 ```
 
 For reference, this is the safe **backup template** the app shows if an AI draft fails the number check (it contains the same exact numbers):
