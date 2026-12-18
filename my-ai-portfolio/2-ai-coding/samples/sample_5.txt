@@ -1,0 +1,7 @@
+HOSPITAL DISCHARGE SUMMARY
+Student ID: S030
+Section: C
+Course: Physics
+Dates: 16.12.2026
+Remarks: Outpatient dental surgery follow-up
+Hospital: Apollo Dental & Specialty Clinic, Chennai
