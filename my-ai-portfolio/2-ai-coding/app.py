@@ -15,6 +15,9 @@ import streamlit as st
 
 from file_extraction import extract_attendance_document
 
+# Resolve directory of app.py so samples/ is found regardless of working directory
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
 
 st.set_page_config(
     page_title="Attendance Document Extractor (AI-46)",
@@ -42,9 +45,10 @@ records = []
 # MODE 1: BUILT-IN SAMPLES (samples/sample_*.txt)
 # -----------------------------------------------------------------------------
 if mode == "Run Built-in 5 Sample Documents":
-    sample_files = sorted(glob.glob("samples/sample_*.txt"))
+    sample_pattern = os.path.join(BASE_DIR, "samples", "sample_*.txt")
+    sample_files = sorted(glob.glob(sample_pattern))
     if not sample_files:
-        st.warning("No files found in `samples/sample_*.txt`. Make sure the `samples/` folder exists.")
+        st.warning(f"No files found in `{sample_pattern}`. Make sure the `samples/` folder exists.")
     else:
         st.success(f"Loaded {len(sample_files)} sample documents from `samples/`.")
         for filepath in sample_files:
