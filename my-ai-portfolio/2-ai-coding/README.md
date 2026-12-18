@@ -1,6 +1,6 @@
 # 💻 AI-Assisted Coding — Attendance Document Extractor (AI-46)
 
-> 🌐 **Live Interactive Streamlit Demo:** https://arumugamamutha19-sketch-my-my-ai-portfolio2-ai-codingapp-7efqzx.streamlit.app/
+> 🌐 **Live Interactive Streamlit App URL:** https://arumugamamutha19-sketch-my-my-ai-portfolio2-ai-codingapp-7efqzx.streamlit.app/
 
 | # | Module | Core Script, UI & Logs | Input Dataset | Headline Result |
 | :--- | :--- | :--- | :--- | :--- |
