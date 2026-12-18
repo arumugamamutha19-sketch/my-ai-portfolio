@@ -4,8 +4,8 @@
 - **Year / Degree / Department:** III Year, B.E. Electronics and Communication Engineering
 - **Course / Batch:** T.I.M.E. Generative AI - Placement Training
 - **GitHub Profile:** https://github.com
-- **Main Capstone App URL (`4-ai-mini-project` — Attendance Shortfall Alert System):** https://streamlit.app
-- **Document Extractor App URL (`2-ai-coding` — Attendance Document Extractor):** https://streamlit.app
+- **Main Capstone App URL (`4-ai-mini-project` — Attendance Shortfall Alert System):** https://aru-4-miniprojectattendance-alertattendance-alertapp-jejo4l.streamlit.app/
+- **Document Extractor App URL (`2-ai-coding` — Attendance Document Extractor):**https://arumugamamutha19-sketch-my-my-ai-portfolio2-ai-codingapp-7efqzx.streamlit.app/
 
 ---
 
