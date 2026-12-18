@@ -18,9 +18,23 @@
 | | **Average (Prompts 2 to 5)** | **5-point rubric (12 total runs)** | **1.5 / 5** | **4.8 / 5** | **+3.3** |
 
 ### 📈 Visual Evaluation Charts
-![Prompt 1 results](prompt1_results.png)
+<img width="458" height="524" alt="image" src="https://github.com/user-attachments/assets/0fd1ace0-4e2a-4831-9ec7-426a1a98754b" />
+
+
+
+
+
+<img width="433" height="572" alt="image" src="https://github.com/user-attachments/assets/b5e65d69-0043-4945-8939-34b860ccddeb" />
+
+
 
 ![Prompts 2 to 5 results](all_prompts_results.png)
+
+<img width="2400" height="1440" alt="all_prompts_results" src="https://github.com/user-attachments/assets/ce68559b-dcc4-470f-a37c-5ea02f35dbf8" />
+
+
+
+
 
 | Prompt Group | Test Method | Scoring Rule |
 | :--- | :--- | :--- |
