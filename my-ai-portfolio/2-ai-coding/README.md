@@ -13,7 +13,7 @@
 ## 1. 🚀 HOW TO RUN & TEST (CLOUD & LOCALLY)
 
 ### Option A: Live Web App (No Setup Required)
-* **Open the deployed dashboard directly:** https://streamlit.app
+* **Open the deployed dashboard directly:**https://arumugamamutha19-sketch-my-my-ai-portfolio2-ai-codingapp-7efqzx.streamlit.app/
 
 ### Option B: Run CLI Extractor Locally (Zero Dependencies)
 ```bash
@@ -94,7 +94,7 @@ streamlit run app.py
 | # | File / Folder | Role | Description |
 | :--- | :--- | :--- | :--- |
 | **1** | **[`file_extraction.py`](./file_extraction.py)** | Core Python Script | Standalone regex extractor converting unstructured attendance slips into JSON |
-| **2** | **[`app.py`](./app.py)** | Streamlit Web App | Interactive UI for batch testing, file upload, and JSON/CSV download <br> **Live URL:** https://streamlit.app |
+| **2** | **[`app.py`](./app.py)** | Streamlit Web App | Interactive UI for batch testing, file upload, and JSON/CSV download <br> **Live URL:** https://arumugamamutha19-sketch-my-my-ai-portfolio2-ai-codingapp-7efqzx.streamlit.app/ |
 | **3** | **[`requirements.txt`](./requirements.txt)** | UI Dependencies | Python package manifest (`streamlit`, `pandas`) for Streamlit Cloud deployment |
 | **4** | **[`result.md`](./result.md)** | Verified Output | Summary table of all 5 extracted records, full JSON output, and schema notes |
 | **5** | **[`logs.md`](./logs.md)** | AI Coding Log | Step-by-step record of AI prompts, iterations, bug fixes, and verification runs |
