@@ -1,43 +1,160 @@
-# Naveen A: Personal AI Portfolio
+# My AI Portfolio | Generative AI & Python Projects
 
-- **Register Number:** 44130303
-- **Year / Degree / Department:** III Year, B.E. Electronics and Communication Engineering
-- **Course / Batch:** T.I.M.E. Generative AI - Placement Training
-- **GitHub Profile:** https://github.com
-- **Main Capstone App URL (`4-ai-mini-project` — Attendance Shortfall Alert System):** https://aru-4-miniprojectattendance-alertattendance-alertapp-jejo4l.streamlit.app/
-- **Document Extractor App URL (`2-ai-coding` — Attendance Document Extractor):**https://arumugamamutha19-sketch-my-my-ai-portfolio2-ai-codingapp-7efqzx.streamlit.app/
+## Student Details
 
----
+**Name:** NAVEEN A
 
-## 🛠️ Skills Learned
-- Prompt engineering with before-and-after measurement
-- AI-assisted coding and debugging (reading API errors, fixing outdated AI-written code, resolving cloud deployment path issues)
-- Python and `pandas` for data handling, regex extraction, and attendance calculations
-- Building and deploying interactive Streamlit web apps (including Groq API integration)
-- Unit testing and edge cases (exactly 75% attendance threshold, zero classes held, missing field fallbacks)
-- Responsible AI: hallucination checks, tone checks, local privacy-first processing, and secret handling
-- Git, GitHub version control, and live deployment on Streamlit Community Cloud
+**Register Number:** 44130303
+
+**Programme:** III B.E.
+
+**Branch & Department:** Electronics and Communication Engineering
 
 ---
 
-## 📂 Portfolio Contents
+## 🚀 LIVE APPLICATIONS
 
-| # | Folder / File | What is Inside | Key Deliverables & Live URLs |
-| :--- | :--- | :--- | :--- |
-| **1** | **[1-prompt-templates](1-prompt-templates/)** | Five structured prompts with weak version, improved version, and measured results | [README.md](1-prompt-templates/README.md) |
-| **2** | **[2-ai-coding](2-ai-coding/)** | AI-assisted Attendance Document Extractor (`AI-46`): regex parser, bugs fixed, and interactive Streamlit UI (**100% accuracy — 5/5 docs, 25/25 fields**) | [README.md](2-ai-coding/README.md) · [file_extraction.py](2-ai-coding/file_extraction.py) · [app.py](2-ai-coding/app.py) · [logs.md](2-ai-coding/logs.md) · [result.md](2-ai-coding/result.md) · [samples/](2-ai-coding/samples/) <br> **Live URL:** https://streamlit.app |
-| **3** | **[3-productivity](3-productivity/)** | AI-generated summary, professional email, and slide outline, each audited with human verification notes | [summary.md](3-productivity/summary.md) · [email.md](3-productivity/email.md) · [slide-outline.md](3-productivity/slide-outline.md) |
-| **4** | **[4-ai-mini-project](4-ai-mini-project/)** | Individual capstone mini-project: **Attendance Shortfall Alert System (AI-46)** with problem framing, workflow, tests, failure modes, and improvements | [README.md](4-ai-mini-project/README.md) <br> **Live Main App URL:** https://streamlit.app |
-| **5** | **[5-reflection.md](5-reflection.md)** | Critical reflection on what AI did well, where it failed, and key engineering takeaways | [5-reflection.md](5-reflection.md) |
+### 1. AI Coding App
+
+https://arumugamamutha19-sketch-my-my-ai-portfolio2-ai-codingapp-7efqzx.streamlit.app/
+
+### 2. Attendance Shortfall Alert System
+
+https://aru-4-miniprojectattendance-alertattendance-alertapp-jejo4l.streamlit.app/
+
+Welcome to my AI portfolio! This repository showcases my learning journey and practical work in Generative AI, prompt engineering, AI-assisted coding, productivity tools, and AI-based application development.
 
 ---
 
-## ✅ Final Summary & Verification Notes
+## 👨‍💻 About Me
 
-| # | Evaluation Pillar | Key Outcomes & Verification Evidence |
-| :--- | :--- | :--- |
-| **1** | **Overall Portfolio Completeness** | All 5 core modules (`1-prompt-templates` through `5-reflection.md`) are complete, documented with structured READMEs, and verified with zero runtime errors. |
-| **2** | **Verified Technical Execution (`2-ai-coding`)** | Delivered a zero-dependency regex extractor ([`file_extraction.py`](2-ai-coding/file_extraction.py)) paired with a deployed Streamlit UI ([`app.py`](2-ai-coding/app.py)) achieving **100% accuracy (5/5 documents, 25/25 fields, 0 `"Not Found"` values)** at https://streamlit.app. |
-| **3** | **Real Debugging & Engineering Growth** | Documented concrete AI-assisted bug fixes in [`logs.md`](2-ai-coding/logs.md), including multi-alias regex groups (`Student ID`, `Roll No`, `Register No`, `ID`), `"Not Found"` crash fallbacks, and dynamic path resolution (`os.path.abspath(__file__)`) for Streamlit Cloud. |
-| **4** | **End-to-End Domain Cohesion (`AI-46`)** | Connected the document extraction pipeline (`2-ai-coding`) directly to the **Attendance Shortfall Alert System (`4-ai-mini-project`)** deployed at https://streamlit.app, enabling faculty to verify valid Medical/OD leaves before issuing parent alerts. |
-| **5** | **Responsible AI & Data Privacy** | Audited AI outputs for hallucinations and tone, kept secrets/API keys out of GitHub, and processed sensitive student medical/leave notes **100% locally** using synthetic student IDs (`S010`–`S030`). |
+I am a third-year Electronics and Communication Engineering student interested in exploring Artificial Intelligence, Generative AI, Python programming, and software development.
+
+Through this portfolio, I aim to demonstrate how AI tools and effective prompting techniques can be used to solve practical problems and develop useful applications.
+
+**Areas of Interest:**
+- Generative AI and Large Language Models (LLMs)
+- Prompt Engineering
+- Python Programming
+- AI-assisted Application Development
+- Productivity Automation
+- Problem Solving
+
+---
+
+## 📂 Portfolio Overview
+
+| Section | Description |
+|---|---|
+| 1. Prompt Templates | Reusable prompts and prompt improvement experiments |
+| 2. AI Coding | Applications and experiments developed with AI assistance |
+| 3. Productivity | Exploring AI tools for improving productivity |
+| 4. AI Mini Project | Practical AI-based application development |
+| 5. Reflection | Learning outcomes, challenges, and improvements |
+
+---
+
+## ⭐ Featured Project: Attendance Shortfall Alert System
+
+**Project Type:** Generative AI + Python Application
+
+**Live Application:**
+
+https://aru-4-miniprojectattendance-alertattendance-alertapp-jejo4l.streamlit.app/
+
+### Project Overview
+
+The Attendance Shortfall Alert System is a Streamlit application designed to help class advisors analyse student attendance and prepare appropriate communication.
+
+The application accepts an attendance CSV file and identifies students whose attendance is below the required 75% threshold.
+
+It combines Python-based attendance calculations with Generative AI to prepare supportive and formal messages.
+
+### Application Screenshots
+
+#### 1. Attendance Dashboard and Data Preview
+
+The dashboard displays attendance records, total records, students below 75%, recoverable cases, and cases that are not recoverable.
+
+<p align="center">
+  <img src="screenshots/attendance-dashboard.webp" width="100%" alt="Attendance Shortfall Alert System Dashboard">
+</p>
+
+#### 2. AI-Generated Student Alerts and Parent Messages
+
+The application generates student alerts and parent messages using attendance information and calculated values.
+
+<p align="center">
+  <img src="screenshots/attendance-alerts.webp" width="100%" alt="AI-Generated Student Alerts and Parent Messages">
+</p>
+
+#### 3. Section Summary for HOD
+
+The application generates a section-level attendance summary for the Head of Department and provides an option to download at-risk CSV data.
+
+<p align="center">
+  <img src="screenshots/hod-summary.webp" width="100%" alt="HOD Attendance Summary and CSV Export">
+</p>
+
+### Key Features
+
+- Upload student attendance data through a CSV file.
+- Identify students whose attendance is below 75%.
+- Calculate the number of additional classes required for attendance recovery.
+- Check whether attendance recovery is possible.
+- Generate supportive attendance alert messages for students.
+- Draft formal messages for parents.
+- Prepare an attendance summary for the Head of Department.
+- Export at-risk attendance records as a CSV file.
+
+### Technology Stack
+
+- Python
+- Streamlit
+- Pandas
+- Groq API
+- Large Language Model: `openai/gpt-oss-120b`
+
+### Responsible AI Approach
+
+- Python handles attendance calculations.
+- The AI model is used for generating communication.
+- The system uses supplied attendance information rather than allowing the AI to invent student details.
+- Attendance-related calculations are separated from AI-generated text.
+
+---
+
+## 1. 📝 Prompt Engineering & Prompt Templates
+
+**Folder:** `1-prompt-templates/`
+
+This section contains reusable prompt templates designed to improve the quality, accuracy, clarity, and consistency of AI-generated responses.
+
+### Prompt Templates Developed
+
+| No. | Prompt Template | Purpose |
+|---|---|---|
+| 1 | Attendance Alert Message | Generate student and parent attendance alerts |
+| 2 | Email to a Trainer | Generate professional email communication |
+| 3 | Summary of a Document | Create concise and structured summaries |
+| 4 | Debugging Help | Identify and explain programming errors |
+| 5 | Slide Outline | Generate organised presentation outlines |
+
+### Prompt Improvement Results
+
+**Prompt 1 – Attendance Alert Message**
+
+| Evaluation | Original Prompt | Improved Prompt |
+|---|---:|---:|
+| Correct numerical details | 16/20 (80%) | 20/20 (100%) |
+
+**Prompts 2–5 – Manual Evaluation**
+
+| Prompt | Original Score | Improved Score |
+|---|---:|---:|
+| Email to a Trainer | 1.7/5 | 5.0/5 |
+| Document Summary | 1.7/5 | 4.7/5 |
+| Debugging Help | 1.3/5 | 5.0/5 |
+| Slide Outline | 1.3/5 | 4.7/5 |
+
+*Note: Prompts 2–5
