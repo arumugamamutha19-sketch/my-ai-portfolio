@@ -161,3 +161,123 @@ This section contains reusable prompt templates designed to improve the quality,
 | Slide Outline | 1.3/5 | 4.7/5 |
 
 *Note: Prompts 2–5
+
+
+
+## 6. AI-Assisted Coding
+
+This section demonstrates how Generative AI can support software development through code generation, debugging, error analysis, and code improvement.
+
+**Live AI Coding App:**
+
+https://arumugamamutha19-sketch-my-my-ai-portfolio2-ai-codingapp-7efqzx.streamlit.app/
+
+---
+
+## 7. AI for Productivity
+
+Explored how AI tools can support everyday academic and professional tasks.
+
+**Applications:**
+- Writing professional emails.
+- Summarising documents.
+- Preparing presentation outlines.
+- Organising information.
+- Improving communication.
+
+---
+
+## 8. AI Mini Project
+
+### Attendance Shortfall Alert System
+
+Developed a Streamlit application to help class advisors analyse student attendance and prepare communication.
+
+**Live Application:**
+
+https://aru-4-miniprojectattendance-alertattendance-alertapp-jejo4l.streamlit.app/
+
+**Key Features:**
+- Upload and analyse attendance CSV files.
+- Identify students below 75% attendance.
+- Calculate the number of additional classes required for recovery.
+- Check whether attendance recovery is possible.
+- Generate student alerts and parent messages.
+- Prepare an HOD section summary using AI.
+
+---
+
+## 9. Reflection & Learning Outcomes
+
+Through this portfolio, I gained practical experience in:
+
+- Understanding Generative AI and prompt engineering.
+- Designing and improving prompts.
+- Developing Python-based applications.
+- Building interactive applications using Streamlit.
+- Integrating AI models through APIs.
+- Evaluating AI-generated responses.
+- Understanding responsible AI usage.
+
+---
+
+## 10. Technologies & Tools
+
+| **Category** | **Technologies** |
+|---|---|
+| Programming Language | Python |
+| Application Development | Streamlit |
+| Data Processing | Pandas |
+| Generative AI | Groq API |
+| AI Model | openai/gpt-oss-120b |
+| Version Control | Git and GitHub |
+
+---
+
+## 11. Responsible AI Practices
+
+- Verify AI-generated information before using it.
+- Avoid sharing confidential or personal information.
+- Review generated messages before sending them.
+- Check AI outputs for accuracy and clarity.
+- Use AI as an assistant rather than relying on it blindly.
+
+---
+
+## 12. Future Improvements
+
+- Develop additional AI-powered applications.
+- Improve application interfaces and usability.
+- Explore more Generative AI models.
+- Strengthen Python programming skills.
+- Build practical projects using AI.
+
+---
+
+## 13. Repository Structure
+
+```text
+my-ai-portfolio/
+│
+├── README.md
+├── screenshots/
+│   ├── attendance-dashboard.webp
+│   ├── attendance-alerts.webp
+│   └── hod-summary.webp
+│
+├── 1-prompt-templates/
+│   └── README.md
+│
+├── 2-ai-coding/
+├── 3-productivity/
+├── 4-ai-mini-project/
+└── 5-reflection.md
+```
+
+---
+
+## 14. Connect with Me
+
+**GitHub Profile:**
+
+https://github.com/arumugamamutha19-sketch
