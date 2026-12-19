@@ -77,7 +77,8 @@ It combines Python-based attendance calculations with Generative AI to prepare s
 The dashboard displays attendance records, total records, students below 75%, recoverable cases, and cases that are not recoverable.
 
 <p align="center">
-  <img src="screenshots/attendance-dashboard.webp" width="100%" alt="Attendance Shortfall Alert System Dashboard">
+ <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/77e1f53b-0d9e-4463-acc2-fcb5d4f603d7" />
+
 </p>
 
 #### 2. AI-Generated Student Alerts and Parent Messages
@@ -85,7 +86,8 @@ The dashboard displays attendance records, total records, students below 75%, re
 The application generates student alerts and parent messages using attendance information and calculated values.
 
 <p align="center">
-  <img src="screenshots/attendance-alerts.webp" width="100%" alt="AI-Generated Student Alerts and Parent Messages">
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/75de736f-5bd7-4798-bea8-d1d5f4fc8e62" />
+
 </p>
 
 #### 3. Section Summary for HOD
@@ -93,7 +95,8 @@ The application generates student alerts and parent messages using attendance in
 The application generates a section-level attendance summary for the Head of Department and provides an option to download at-risk CSV data.
 
 <p align="center">
-  <img src="screenshots/hod-summary.webp" width="100%" alt="HOD Attendance Summary and CSV Export">
+ <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3c81f2c9-a16a-411f-a533-69b5c744876e" />
+
 </p>
 
 ### Key Features
