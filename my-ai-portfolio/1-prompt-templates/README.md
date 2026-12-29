@@ -54,7 +54,7 @@
 
 | Design Principle | How It Improved Output Quality | Measured Impact |
 | :--- | :--- | :--- |
-| **Fixed Format & Word Caps** | Bullet counts and strict word limits made responses verifiable | Lifted Prompts 2–5 from **1.5 / 5** to **4.8 / 5** |
+| **Fixed Format & Word Caps** | Bullet counts and strict word limits made responses verifiable | Lifted  from **1.5 / 5** to **4.8 / 5** |
 | **"Use Only These Facts"** | Prevented the LLM from inventing links, policies, or contact info | Eliminated hallucinations in Prompts 2, 3, and 5 |
 | **Verbatim Number Rule** | Forced exact copying of Python-calculated attendance figures | Fixed all 4 errors in Prompt 1 (**80% → 100%**) |
 | **Numbered Step-by-Step Output** | Required cause, minimal fix, and verification in order | Achieved **5.0 / 5** across every run in Prompt 4 |
